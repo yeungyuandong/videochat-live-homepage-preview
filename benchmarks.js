@@ -19,8 +19,12 @@ function competitionRanks(scored) {
   return ranks;
 }
 
+function modelAssetPath(path) {
+  return path ? path.replace(/^(?:\.\.\/)+/, '') : '';
+}
+
 function modelLogo(model) {
-  if (model.logo) return `<img class="ranking-logo" src="${model.logo}" alt="" aria-hidden="true">`;
+  if (model.logo) return `<img class="ranking-logo" src="${modelAssetPath(model.logo)}" alt="" aria-hidden="true">`;
   const badge = model.badge || model.short || model.name.slice(0, 5).toUpperCase();
   return `<span class="ranking-monogram" aria-hidden="true">${badge}</span>`;
 }
