@@ -5,32 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VideoChat-Live: Proactive Intelligence in Full-Duplex Streaming Video Interaction</title>
   <meta name="description" content="VideoChat-Live learns when to speak in full-duplex streaming video interaction.">
-  <link rel="icon" href="../assets/logo.png">
+  <link rel="icon" href="assets/logo.png">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preload" as="image" href="../demo/out/videochat-live-preview-cover.png">
+  <link rel="preload" as="image" href="demo/out/videochat-live-preview-cover.png">
 </head>
 <body>
   <header class="nav">
     <nav class="nav-inner" aria-label="Main navigation">
-      <a class="brand" href="#top"><img src="../assets/logo.png" alt=""><span>VideoChat-Live</span></a>
+      <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>VideoChat-Live</span></a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero wrap" aria-labelledby="page-title">
       <div class="hero-copy">
-        <img class="hero-logo" src="../assets/logo.png" alt="">
+        <img class="hero-logo" src="assets/logo.png" alt="">
         <h1 id="page-title">VideoChat-Live:<br><span>Proactive Intelligence</span><br>in Full-Duplex Streaming<br>Video Interaction</h1>
         <div class="resource-links" aria-label="Project resources">
           <a class="resource-button resource-muted resource-with-icon" href="https://github.com/MCG-NJU/VideoChat-Live" target="_blank" rel="noopener" aria-label="Code on GitHub">
-            <img class="resource-icon github-icon" src="../assets/github-mark.svg" alt="">
+            <img class="resource-icon github-icon" src="assets/github-mark.svg" alt="">
             <span>Code</span>
           </a>
           <a class="resource-button resource-muted" href="#citation" aria-disabled="true">
             <span>Technical report</span><small>coming soon</small>
           </a>
           <a class="resource-button resource-muted resource-with-icon" href="https://huggingface.co/yyd7/VideoChat-Live-Pro" target="_blank" rel="noopener" aria-label="VideoChat-Live Pro on Hugging Face">
-            <img class="resource-icon" src="../assets/huggingface-mark.png" alt="">
+            <img class="resource-icon" src="assets/huggingface-mark.png" alt="">
             <span>Model</span>
           </a>
         </div>
@@ -38,8 +38,8 @@
       <div class="hero-card">
         <div class="card-video">
           <video id="hero-demo-video" controls playsinline preload="metadata" aria-label="VideoChat-Live Proactive Interaction demo"
-                 poster="../demo/out/videochat-live-preview-cover.png"
-                 src="../demo/out/videochat-live-preview.mp4"></video>
+                 poster="demo/out/videochat-live-preview-cover.png"
+                 src="demo/out/videochat-live-preview.mp4"></video>
         </div>
         <div class="demo-switcher" role="group" aria-label="Demo views">
           <button class="demo-switch active" type="button" data-demo="proactive" aria-pressed="true">Proactive Interaction</button>
@@ -87,8 +87,8 @@
                 </div>
               </div>
               <div class="chart-scroll" id="proactive-chart-scroll" role="region" aria-labelledby="proactive-benchmark-title">
-                <a class="chart-link" href="../charts/benchmarks/interactionbench.svg" target="_blank" rel="noopener" title="Open full-size chart in a new tab" draggable="false">
-                  <img id="proactive-benchmark-chart" src="../charts/benchmarks/interactionbench.svg" alt="InteractionBench scores" draggable="false">
+                <a class="chart-link" href="charts/benchmarks/interactionbench.svg" target="_blank" rel="noopener" title="Open full-size chart in a new tab" draggable="false">
+                  <img id="proactive-benchmark-chart" src="charts/benchmarks/interactionbench.svg" alt="InteractionBench scores" draggable="false">
                 </a>
               </div>
             </div>
@@ -116,8 +116,8 @@
                 <strong id="perception-benchmark-title"></strong>
                 <div class="result-meta-right"><span id="perception-benchmark-count"></span><div id="perception-benchmark-sort" class="benchmark-sort-tabs"></div></div>
               </div>
-              <a class="chart-link" href="../charts/benchmarks/ovo_bench.svg" target="_blank" rel="noopener" title="Open full-size chart in a new tab">
-                <img id="perception-benchmark-chart" src="../charts/benchmarks/ovo_bench.svg" alt="OVO-Bench scores" width="1920" height="1080">
+              <a class="chart-link" href="charts/benchmarks/ovo_bench.svg" target="_blank" rel="noopener" title="Open full-size chart in a new tab">
+                <img id="perception-benchmark-chart" src="charts/benchmarks/ovo_bench.svg" alt="OVO-Bench scores" width="1920" height="1080">
               </a>
             </div>
           </div>
@@ -148,7 +148,7 @@
             </ul>
           </div>
           <figure class="tech-figure tech-figure-sft">
-            <img src="../charts/w_dstl.png" alt="Weighted Duplex State Transition Learning, with silence and response states across a streaming reply">
+            <img src="charts/w_dstl.png" alt="Weighted Duplex State Transition Learning, with silence and response states across a streaming reply">
           </figure>
         </article>
         <article id="tech-streaming-rl" class="core-tech-view" role="tabpanel" aria-labelledby="tech-tab-streaming-rl" hidden>
@@ -162,7 +162,7 @@
             </ul>
           </div>
           <figure class="tech-figure">
-            <img src="../charts/rl_method_figure.png" alt="Streaming-RL method overview with rollout sampling, quality-weighted one-to-one matching and GRPO update">
+            <img src="charts/rl_method_figure.png" alt="Streaming-RL method overview with rollout sampling, quality-weighted one-to-one matching and GRPO update">
           </figure>
         </article>
         <article id="tech-realtime-cua" class="core-tech-view" role="tabpanel" aria-labelledby="tech-tab-realtime-cua" hidden>
@@ -178,7 +178,7 @@
             <p class="tech-coming tech-coming-positive">VideoChat-Live-CUA checkpoint coming soon.</p>
           </div>
           <figure class="tech-figure tech-figure-cua">
-            <img src="../charts/realtime_cua.png" alt="Realtime CUA with visual memory, atomic actions and updated-screen feedback">
+            <img src="charts/realtime_cua.png" alt="Realtime CUA with visual memory, atomic actions and updated-screen feedback">
           </figure>
         </article>
       </div>
